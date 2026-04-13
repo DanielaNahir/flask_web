@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Contacto{% endblock %}
+
+{% block content %}
+<h2>Contacto</h2>
+<p>Podés comunicarte con nosotros o acercarte a nuestra sucursal.</p>
+
+<form class="form">
+    <input type="text" placeholder="Nombre">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Mensaje"></textarea>
+    <button>Enviar</button>
+</form>
+
+<section class="info">
+    <h3>Información</h3>
+    <p>📍 Dirección: Av. Siempre Viva 123</p>
+    <p>📞 Teléfono: 1234-5678</p>
+    <p>🕒 Horario: Lun a Sáb 9:00 - 18:00</p>
+</section>
+{% endblock %}

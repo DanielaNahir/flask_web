@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Veterinaria{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">🐾 Patitas Felices</h1>
+            <nav>
+                <a href="/">Inicio</a>
+                <a href="/servicios">Servicios</a>
+                <a href="/productos">Tienda</a>
+                <a href="/contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Veterinaria Patitas Felices</p>
+            <p>📍 Buenos Aires | ☎ 1234-5678 | ✉ contacto@vet.com</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
